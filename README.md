@@ -24,3 +24,19 @@ flowchart TD
     style E fill:#FEF3C7,stroke:#C4A35A,color:#55421C
     style F fill:#DCFCE7,stroke:#6BA583,color:#244D35
 ```
+
+## Features
+
+- Checks for README.md, .gitignore, and LICENSE files.
+- Detects a .env file in the main project folder.
+- Identifies files larger than 10 MB.
+- Excludes the .git directory from file scanning.
+- Validates the project folder path.
+- Displays scan results in the terminal.
+- Requires no external libraries.
+
+## Limitations
+
+This version performs basic file checks.
+It does not verify Git tracking status, inspect file
+contents for secrets, or guarantee repository security.
